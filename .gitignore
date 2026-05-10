@@ -24,11 +24,6 @@ dist-ssr
 *.sw?
 *.pkl
 *.tar.gz
-samconfig.toml
-resources-to-import.json
 
 .env
-.env.development
-.env.production
-
 .venv

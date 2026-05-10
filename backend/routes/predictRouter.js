@@ -1,5 +1,5 @@
 import { Router } from "express";
-import { predictService } from "../../services/predictService.js";
+import { predictService } from "../services/predictService.js";
 
 const router = Router();
 
